@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Pirate Strip
+GenericName=Ocean Roguelike Strip Game
+Comment=Roguelike semi-idle pirate ship desktop strip game
+Exec=pirate-strip
+Icon=pirate_strip
+Terminal=false
+Categories=Game;
+Keywords=pirate;ship;roguelike;idle;
+StartupNotify=true
+StartupWMClass=dev.antigravity.pirate_strip

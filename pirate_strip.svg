@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f2537"/>
+      <stop offset="62%" stop-color="#1a4e68"/>
+      <stop offset="100%" stop-color="#2e7e86"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0e5b6e"/>
+      <stop offset="100%" stop-color="#072838"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fce08b"/>
+      <stop offset="50%" stop-color="#e2a83c"/>
+      <stop offset="100%" stop-color="#9e6416"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Brass badge border -->
+  <rect x="6" y="6" width="116" height="116" rx="24" fill="url(#sky)" stroke="url(#gold)" stroke-width="5"/>
+
+  <!-- Sunset glow behind sails -->
+  <circle cx="64" cy="60" r="30" fill="#f7b955" opacity="0.24"/>
+  <circle cx="64" cy="62" r="20" fill="#ffd97d" opacity="0.32"/>
+
+  <!-- Pirate ship sails & masts -->
+  <rect x="52" y="25" width="3.6" height="58" rx="1.5" fill="#7c4a21"/>
+  <rect x="73" y="32" width="3.2" height="51" rx="1.5" fill="#7c4a21"/>
+
+  <!-- Main billowing sails -->
+  <path d="M55 34 Q70 43 56 64 L36 62 Q43 46 37 35 Z" fill="#f6e7c8" stroke="#c8ad80" stroke-width="1.4"/>
+  <path d="M76 41 Q89 49 77 67 L61 65 Q66 52 62 42 Z" fill="#eed7ae" stroke="#bf9f72" stroke-width="1.4"/>
+
+  <!-- Red/gold trim stripe -->
+  <path d="M38 48 L56 49" stroke="#a62b2b" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Black pirate pennant with gold skull dot -->
+  <path d="M54 25 L34 22 L38 27 L33 32 L54 31 Z" fill="#1b1312"/>
+  <circle cx="44" cy="27" r="2.6" fill="#fae29c"/>
+
+  <!-- Hull -->
+  <path d="M26 78 L98 78 Q94 94 78 97 L41 97 Q29 94 26 78 Z" fill="#4f2912" stroke="#2c1408" stroke-width="2"/>
+  <path d="M29 82 L95 82" stroke="#d89d3b" stroke-width="2.5"/>
+  <!-- Gunports -->
+  <rect x="44" y="85" width="5" height="4" rx="1" fill="#1d0d06"/>
+  <rect x="57" y="85" width="5" height="4" rx="1" fill="#1d0d06"/>
+  <rect x="70" y="85" width="5" height="4" rx="1" fill="#1d0d06"/>
+  <rect x="83" y="85" width="5" height="4" rx="1" fill="#1d0d06"/>
+
+  <!-- Rolling ocean waves -->
+  <path d="M8 92 Q24 85 40 92 T72 92 T104 92 T120 92 L120 100 Q120 119 100 119 L28 119 Q8 119 8 100 Z" fill="url(#sea)"/>
+  <path d="M12 96 Q28 90 44 96 T76 96 T112 96" fill="none" stroke="#8adbe6" stroke-width="2.2" stroke-linecap="round" opacity="0.65"/>
+</svg>

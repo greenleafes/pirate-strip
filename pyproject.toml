@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pirate-strip"
+version = "1.0.0"
+description = "A dynamically resizable maritime roguelike semi-idle desktop strip built with Python, GTK4, and Cairo."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = [
+    "PyGObject>=3.46",
+    "pycairo>=1.24",
+]
+keywords = ["game", "pirate", "roguelike", "gtk4", "cairo", "wayland", "kde"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: X11 Applications :: GTK",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: Games/Entertainment :: Role-Playing",
+]
+
+[project.scripts]
+pirate-strip = "pirate_strip.app:run"
+
+[project.urls]
+Homepage = "https://github.com/greenleafes/pirate-strip"
+Repository = "https://github.com/greenleafes/pirate-strip"
+Issues = "https://github.com/greenleafes/pirate-strip/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["pirate_strip*"]
