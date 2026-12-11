@@ -1,0 +1,30 @@
+# Maintainer: greenleafes <https://github.com/greenleafes/pirate-strip>
+pkgname=pirate-strip
+pkgver=1.0.0
+pkgrel=1
+pkgdesc="Always-on-top maritime roguelike semi-idle desktop strip in Python, GTK4, and Cairo"
+arch=('any')
+url="https://github.com/greenleafes/pirate-strip"
+license=('MIT')
+depends=('python' 'python-gobject' 'python-cairo' 'gtk4')
+makedepends=('python-build' 'python-installer' 'python-wheel' 'python-setuptools')
+source=("${pkgname}-${pkgver}.tar.gz::https://github.com/greenleafes/pirate-strip/archive/refs/tags/v${pkgver}.tar.gz")
+sha256sums=('SKIP')
+
+build() {
+    cd "${srcdir}/${pkgname}-${pkgver}"
+    python -m build --wheel --no-isolation
+}
+
+package() {
+    cd "${srcdir}/${pkgname}-${pkgver}"
+    python -m installer --destdir="${pkgdir}" dist/*.whl
+    install -Dm644 dev.antigravity.pirate_strip.desktop \
+        "${pkgdir}/usr/share/applications/dev.antigravity.pirate_strip.desktop"
+    install -Dm644 pirate_strip.svg \
+        "${pkgdir}/usr/share/icons/hicolor/scalable/apps/pirate_strip.svg"
+    install -Dm644 packaging/appstream/dev.antigravity.pirate_strip.metainfo.xml \
+        "${pkgdir}/usr/share/metainfo/dev.antigravity.pirate_strip.metainfo.xml"
+    install -Dm644 LICENSE \
+        "${pkgdir}/usr/share/licenses/${pkgname}/LICENSE"
+}
