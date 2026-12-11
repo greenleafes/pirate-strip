@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>dev.antigravity.pirate_strip</id>
+  <name>Pirate Strip</name>
+  <summary>Always-on-top maritime roguelike ship strip for Linux and Steam Deck</summary>
+  <metadata_license>MIT</metadata_license>
+  <project_license>MIT</project_license>
+  <description>
+    <p>
+      Pirate Strip is a dynamically resizable, always-on-top semi-idle pirate roguelike built with
+      Python, GTK4, and Cairo. Shrink it into a borderless strip along the edge of your desktop or
+      expand it into a panoramic seascape while coding, browsing, or gaming.
+    </p>
+    <p>
+      Sail across five charted seas, battle enemy frigates and Kraken bosses with switchable Heavy
+      Iron, Chain Shot, and Greek Fire ammunition, launch grappling raids, upgrade your fleet in
+      port, paint custom 12x8 pixel flags, and intercept rival fleets via PvP Fleet Codes.
+    </p>
+  </description>
+  <launchable type="desktop-id">dev.antigravity.pirate_strip.desktop</launchable>
+  <url type="homepage">https://github.com/greenleafes/pirate-strip</url>
+  <url type="bugtracker">https://github.com/greenleafes/pirate-strip/issues</url>
+  <provides>
+    <binary>pirate-strip</binary>
+  </provides>
+  <screenshots>
+    <screenshot type="default">
+      <caption>Broadside combat at golden dusk across the Merchant Strait</caption>
+      <image>https://raw.githubusercontent.com/greenleafes/pirate-strip/main/assets/social_preview.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Anchored at Port Nassau Harbor at dawn</caption>
+      <image>https://raw.githubusercontent.com/greenleafes/pirate-strip/main/assets/harbor_dawn.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Stormy night encounter in the Cursed Foglands</caption>
+      <image>https://raw.githubusercontent.com/greenleafes/pirate-strip/main/assets/cursed_foglands.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>The Crimson Queen emerging across Kraken's Abyss</caption>
+      <image>https://raw.githubusercontent.com/greenleafes/pirate-strip/main/assets/abyss_twilight.png</image>
+    </screenshot>
+  </screenshots>
+  <releases>
+    <release version="1.0.0" date="2026-12-11">
+      <description>
+        <p>Initial public release featuring the ink-and-oil Cairo renderer, KDE Plasma 6 Wayland and X11 always-on-top strip support, custom livery studio, and 5-region campaign.</p>
+      </description>
+    </release>
+  </releases>
+  <content_rating type="oars-1.1">
+    <content_attribute id="violence-cartoon">mild</content_attribute>
+  </content_rating>
+  <categories>
+    <category>Game</category>
+  </categories>
+</component>
